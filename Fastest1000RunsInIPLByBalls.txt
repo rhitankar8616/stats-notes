@@ -1,0 +1,57 @@
+--------------------------------------------------------------------------------------
+Fastest batters to reach 1000 runs in Indian Premier League
+--------------------------------------------------------------------------------------
+
+
+batters              | balls | start date  | end date    | team                       
+---------------------+-------+-------------+-------------+----------------------------
+Vaibhav Sooryavanshi | 440   | 19 Apr 2025 | 29 May 2026 | RR                         
+AD Russell           | 545   | 17 May 2012 | 30 Mar 2019 | DD, KKR                    
+TH David             | 560   | 24 Sep 2021 | 18 Apr 2026 | RCB, MI                    
+TM Head              | 575   | 20 Apr 2016 | 17 Apr 2025 | RCB, SRH                   
+PD Salt              | 576   | 20 Apr 2023 | 29 May 2025 | DC, KKR, RCB               
+H Klaasen            | 594   | 20 Apr 2018 | 23 Mar 2025 | RR, RCB, SRH               
+V Sehwag             | 604   | 19 Apr 2008 | 17 Apr 2011 | DD                         
+YK Pathan            | 605   | 19 Apr 2008 | 07 Apr 2010 | RR                         
+GJ Maxwell           | 609   | 05 Apr 2012 | 10 Apr 2017 | DD, MI, KXIP               
+SP Narine            | 617   | 08 Apr 2012 | 07 May 2022 | KKR                        
+CH Gayle             | 617   | 19 Apr 2009 | 27 May 2011 | KKR, RCB                   
+RM Patidar           | 626   | 09 Apr 2021 | 18 Apr 2025 | RCB                        
+LS Livingstone       | 628   | 13 Apr 2019 | 02 Apr 2025 | RR, PBKS, RCB              
+RR Pant              | 630   | 27 Apr 2016 | 10 May 2018 | DD                         
+JM Sharma            | 641   | 03 Apr 2022 | 12 Apr 2026 | PBKS, RCB                  
+SO Hetmyer           | 642   | 23 Mar 2019 | 16 Apr 2023 | RCB, DC, RR                
+HH Pandya            | 651   | 19 Apr 2015 | 28 Apr 2019 | MI                         
+N Pooran             | 655   | 25 Mar 2019 | 10 Apr 2023 | KXIP, PBKS, SRH, LSG       
+DA Miller            | 667   | 20 Apr 2012 | 12 Apr 2015 | KXIP                       
+P Simran Singh       | 674   | 29 Apr 2019 | 26 Apr 2025 | KXIP, PBKS                 
+JC Buttler           | 680   | 09 Apr 2016 | 13 May 2018 | MI, RR                     
+AC Gilchrist         | 684   | 20 Apr 2008 | 14 Mar 2010 | DCh                        
+Tilak Varma          | 685   | 27 Mar 2022 | 22 Apr 2024 | MI                         
+KA Pollard           | 689   | 17 Mar 2010 | 26 May 2013 | MI                         
+RK Singh             | 690   | 08 Apr 2018 | 11 Apr 2025 | KKR                        
+YBK Jaiswal          | 692   | 22 Sep 2020 | 07 May 2023 | RR                         
+SR Watson            | 692   | 19 Apr 2008 | 05 May 2012 | RR                         
+ML Hayden            | 694   | 19 Apr 2008 | 03 Apr 2010 | CSK                        
+MM Ali               | 695   | 07 May 2018 | 27 Apr 2023 | RCB, CSK                   
+Abhishek Sharma      | 697   | 12 May 2018 | 31 Mar 2024 | DD, SRH                    
+KH Pandya            | 702   | 16 Apr 2016 | 10 Nov 2020 | MI                         
+PP Shaw              | 702   | 23 Apr 2018 | 27 Apr 2021 | DD, DC                     
+JM Bairstow          | 703   | 24 Mar 2019 | 25 Apr 2021 | SRH                        
+SK Raina             | 704   | 19 Apr 2008 | 25 Mar 2010 | CSK                        
+SE Marsh             | 706   | 01 May 2008 | 02 May 2011 | KXIP                       
+S Dube               | 710   | 23 Mar 2019 | 10 May 2023 | RCB, RR, CSK               
+DP Conway            | 713   | 26 Mar 2022 | 08 Apr 2025 | CSK                        
+CA Lynn              | 720   | 18 May 2012 | 07 Apr 2019 | DCh, KKR                   
+A Badoni             | 727   | 28 Mar 2022 | 09 Apr 2026 | LSG                        
+MR Marsh             | 727   | 16 Apr 2010 | 22 Apr 2025 | DCh, PWI, RPS, SRH, DC, LSG
+B Sai Sudharsan      | 730   | 08 Apr 2022 | 10 May 2024 | GT                         
+DA Warner            | 731   | 02 May 2009 | 19 May 2012 | DD                         
+DR Smith             | 734   | 21 May 2008 | 23 Apr 2014 | MI, DCh, CSK               
+R Parag              | 735   | 11 Apr 2019 | 02 May 2024 | RR                         
+MP Stoinis           | 736   | 11 Apr 2016 | 01 May 2022 | KXIP, RCB, DC, LSG         
+KL Rahul             | 737   | 16 Apr 2013 | 04 May 2018 | RCB, SRH, KXIP             
+KP Pietersen         | 739   | 18 Apr 2009 | 17 Apr 2016 | RCB, DD, RPS               
+RA Tripathi          | 740   | 11 Apr 2017 | 11 Apr 2021 | RPS, RR, KKR               
+N Rana               | 745   | 11 May 2016 | 19 Apr 2019 | MI, KKR                    
+R Tewatia            | 745   | 23 May 2014 | 04 May 2024 | RR, KXIP, DD, DC, GT       
